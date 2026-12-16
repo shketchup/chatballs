@@ -6,6 +6,7 @@
 That's it! You should now see that when a chatter leaves a message, they are added as a ball to the stream and any subsequent messages will make the ball move around
 
 # TODO
+- [ ] Create fork switching comfy.js to the streamer.bot websocket app client to allow for channel point interactions
 - [X] Prevent bots from getting a ball
 - [ ] Make messages that tag someone move ball towards theirs if they are in the chat
 - [ ] Add a blacklist on users that can appear
