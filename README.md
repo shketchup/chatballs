@@ -4,7 +4,7 @@
 - Add the index.html file as a browser source in OBS
 
 That's it! You should now see that when a chatter leaves a message, they are added as a ball to the stream and any subsequent messages will make the ball move around
-
+*if you want to use chatballs without streamer.bot, then use the version on the confyjs branch*
 # TODO
 - [X] Create fork switching comfy.js to the streamer.bot websocket app client to allow for channel point interactions
 - [ ] Make messages that tag someone move ball towards theirs if they are in the chat
