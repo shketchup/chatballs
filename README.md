@@ -3,6 +3,8 @@
 - Open streamer.bot and enable WebSocket Server in the Servers/Clients menu, then run it
 - Add the index.html file as a browser source in OBS
 
+if you would like to change any settings, you can find them in config.js
+
 That's it! You should now see that when a chatter leaves a message, they are added as a ball to the stream and any subsequent messages will make the ball move around
 
 # TODO
